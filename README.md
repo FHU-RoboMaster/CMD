@@ -97,13 +97,13 @@ All three Topics are created in multi-publisher mode.
 
 ## 5. 配置示例 / Configuration Example
 
-`xrobot instance add QDU-Robomaster/CMD` 写入的实例，各项为默认值：
+`xrobot instance add FHU-RoboMaster/CMD` 写入的实例，各项为默认值：
 
-An instance written by `xrobot instance add QDU-Robomaster/CMD`, with all values at their defaults:
+An instance written by `xrobot instance add FHU-RoboMaster/CMD`, with all values at their defaults:
 
 ```yaml
 modules:
-  - module: QDU-Robomaster/CMD
+  - module: FHU-RoboMaster/CMD
     id: cmd
     args:
       - mode: CMD::Mode::CMD_OP_CTRL
